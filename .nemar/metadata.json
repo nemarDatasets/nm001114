@@ -1,0 +1,79 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Rebecca Keilhauer": {},
+    "Chen-Yu Wang": {},
+    "Jan Dübel": {},
+    "Didier Stricker": {},
+    "Michael Lorenz": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.20843111",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-026-07791-2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001114",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001114",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "GaitMoText: A Multimodal Dataset for Clinical Gait Analysis compromising Optical Motion Capture and Textual Gait Analyses from Patients undergoing Total Knee Arthroplasty",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "motion"
+  ],
+  "resource_type_specific": "Motion Dataset",
+  "sizes": [
+    "178 MB (346 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "GaitMoText is a multimodal clinical gait dataset from 23 patients undergoing total knee arthroplasty, combining optical motion capture with textual gait analyses. It includes 345 walking trials recorded before and after surgery, each with 3D anatomical keypoint trajectories (30 landmarks) and 3D joint angles (15 joints). The data are organized in BIDS Motion format to support clinical gait analysis and multimodal modeling.",
+  "methods_description": "Walking trials were recorded at 80 Hz with a SIMI Motion markerless 8-camera optical motion capture system in pre-operative and post-operative sessions. 3D keypoint trajectories (in m) and joint angles (in deg) were converted to BIDS Motion format. Participant demographics were de-identified.",
+  "keywords": [
+    {
+      "term": "gait analysis"
+    },
+    {
+      "term": "motion capture"
+    },
+    {
+      "term": "total knee arthroplasty"
+    },
+    {
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+    },
+    {
+      "term": "Arthroplasty, Replacement, Knee",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019645"
+    },
+    {
+      "term": "joint angles"
+    },
+    {
+      "term": "BIDS Motion"
+    }
+  ],
+  "source_hash": "3e8fa219c4a2114552c71891e24072656d78a5a0bc95a1552721b79ff2dadca3"
+}
