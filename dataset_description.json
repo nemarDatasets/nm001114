@@ -1,0 +1,27 @@
+{
+  "Name": "GaitMoText: A Multimodal Dataset for Clinical Gait Analysis compromising Optical Motion Capture and Textual Gait Analyses from Patients undergoing Total Knee Arthroplasty",
+  "Version": "1.0.0",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Rebecca Keilhauer",
+    "Chen-Yu Wang",
+    "Jan D\u00fcbel",
+    "Didier Stricker",
+    "Michael Lorenz"
+  ],
+  "EthicsApprovals": [
+    "Our study was approved by the Ethical Committee of the German Research Center for Artificial Intelligence, and all records comply with the Declaration of Helsinki. Written, informed consent was obtained from all participants prior to participation, including explicit consent for the anonymized publication and sharing of the collected data."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-026-07791-2"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.20843111",
+      "URL": "https://zenodo.org/records/19728113"
+    }
+  ],
+  "HowToAcknowledge": "Please cite Keilhauer, Wang, D\u00fcbel, Stricker & Lorenz (2026), Scientific Data (doi:10.1038/s41597-026-07791-2) and Zenodo dataset doi:10.5281/zenodo.20843111."
+}

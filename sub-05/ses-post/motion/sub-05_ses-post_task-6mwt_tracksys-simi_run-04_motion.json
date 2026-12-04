@@ -1,0 +1,13 @@
+{
+  "TaskName": "6mwt",
+  "TaskDescription": "Six-minute walking test (6MWT) along a 6-meter corridor recorded with an 8-camera markerless optical motion capture system (SIMI Motion, 80 Hz) before and/or 6 weeks after total knee arthroplasty.",
+  "SamplingFrequency": 80.0,
+  "Manufacturer": "SIMI Reality Motion Systems",
+  "TrackingSystemName": "SIMI Motion",
+  "POSChannelCount": 90,
+  "ORNTChannelCount": 45,
+  "MotionChannelCount": 135,
+  "TrackedPointsCount": 30,
+  "RecordingDuration": 4.975,
+  "MissingValues": "n/a"
+}

@@ -1,0 +1,25 @@
+{
+  "participant_id": {
+    "Description": "De-identified patient identifier."
+  },
+  "sex": {
+    "Description": "Biological sex (F/M, or n/a where invalid in upstream table)."
+  },
+  "age": {
+    "Description": "Patient age at baseline.",
+    "Units": "years"
+  },
+  "height_m": {
+    "Description": "Patient height.",
+    "Units": "m"
+  },
+  "affected_side": {
+    "Description": "Side of total knee arthroplasty (L/R)."
+  },
+  "has_preop": {
+    "Description": "Whether pre-operative session (ses-pre) is present."
+  },
+  "has_postop": {
+    "Description": "Whether post-operative session (ses-post) is present."
+  }
+}
