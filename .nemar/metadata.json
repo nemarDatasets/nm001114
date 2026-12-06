@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "GaitMoText: A Multimodal Dataset for Clinical Gait Analysis compromising Optical Motion Capture and Textual Gait Analyses from Patients undergoing Total Knee Arthroplasty",
+  "description": "GaitMoText is a multimodal clinical gait dataset from 23 patients undergoing total knee arthroplasty, recorded before and after surgery. It contains markerless optical motion capture of 345 walking trials, with 3D anatomical keypoint trajectories and 3D joint angles, paired with textual gait analyses. The data are organized in BIDS Motion format to support clinical gait analysis and multimodal modeling.",
+  "methods_description": "Walking trials were recorded at 80 Hz with an 8-camera SIMI Motion markerless optical motion capture system in pre-operative and post-operative sessions. Each trial provides 30 anatomical landmark trajectories (in m) and 15 joint angles (in deg). The data were converted to BIDS Motion format (_motion.tsv, _channels.tsv, _motion.json).",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Rebecca Keilhauer": {},
     "Chen-Yu Wang": {},
@@ -8,6 +13,29 @@
     "Didier Stricker": {},
     "Michael Lorenz": {}
   },
+  "keywords": [
+    {
+      "term": "gait analysis"
+    },
+    {
+      "term": "motion capture"
+    },
+    {
+      "term": "Arthroplasty, Replacement, Knee",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019645"
+    },
+    {
+      "term": "joint kinematics"
+    },
+    {
+      "term": "clinical gait text reports"
+    },
+    {
+      "term": "BIDS Motion"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.20843111",
@@ -30,14 +58,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "GaitMoText: A Multimodal Dataset for Clinical Gait Analysis compromising Optical Motion Capture and Textual Gait Analyses from Patients undergoing Total Knee Arthroplasty",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Motion Dataset",
   "modalities": [
     "motion"
   ],
-  "resource_type_specific": "Motion Dataset",
   "sizes": [
     "178 MB (346 files)"
   ],
@@ -46,34 +71,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "GaitMoText is a multimodal clinical gait dataset from 23 patients undergoing total knee arthroplasty, combining optical motion capture with textual gait analyses. It includes 345 walking trials recorded before and after surgery, each with 3D anatomical keypoint trajectories (30 landmarks) and 3D joint angles (15 joints). The data are organized in BIDS Motion format to support clinical gait analysis and multimodal modeling.",
-  "methods_description": "Walking trials were recorded at 80 Hz with a SIMI Motion markerless 8-camera optical motion capture system in pre-operative and post-operative sessions. 3D keypoint trajectories (in m) and joint angles (in deg) were converted to BIDS Motion format. Participant demographics were de-identified.",
-  "keywords": [
-    {
-      "term": "gait analysis"
-    },
-    {
-      "term": "motion capture"
-    },
-    {
-      "term": "total knee arthroplasty"
-    },
-    {
-      "term": "Gait",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
-    },
-    {
-      "term": "Arthroplasty, Replacement, Knee",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019645"
-    },
-    {
-      "term": "joint angles"
-    },
-    {
-      "term": "BIDS Motion"
-    }
-  ],
-  "source_hash": "3e8fa219c4a2114552c71891e24072656d78a5a0bc95a1552721b79ff2dadca3"
+  "source_hash": "dae2f0e18f22386a264e0ce9359482b76334872d1bfefebc65101f1f52e7285e"
 }
