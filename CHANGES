@@ -1,2 +1,5 @@
+1.0.1 2026-12-06
+  - Align CHANGES release date to 2026-12-06 for release gate verification.
+
 1.0.0 2026-12-04
   - Initial BIDS Motion conversion from Zenodo record 19728113 / 20843111 (CC-BY-4.0).
