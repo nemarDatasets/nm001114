@@ -1,6 +1,6 @@
 {
   "Name": "GaitMoText: A Multimodal Dataset for Clinical Gait Analysis compromising Optical Motion Capture and Textual Gait Analyses from Patients undergoing Total Knee Arthroplasty",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
