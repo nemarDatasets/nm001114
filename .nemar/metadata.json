@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "GaitMoText: A Multimodal Dataset for Clinical Gait Analysis compromising Optical Motion Capture and Textual Gait Analyses from Patients undergoing Total Knee Arthroplasty",
-  "description": "GaitMoText is a BIDS Motion dataset of markerless optical motion capture recordings from 23 patients undergoing total knee arthroplasty. It includes 345 walking trials from a six-minute walking test, recorded pre-operatively and 6 weeks post-operatively. Each trial provides 3D anatomical keypoint trajectories (30 landmarks) and 3D joint angles (15 joints) sampled at 80 Hz. De-identified demographics are included.",
-  "methods_description": "Walking trials were recorded with an 8-camera markerless SIMI Motion optical capture system at 80 Hz during a standardized six-minute walking test along a 6-meter corridor. Patients were recorded before and 6 weeks after total knee arthroplasty. Keypoint trajectories (30 landmarks, m) and joint angles (15 joints, deg) were converted to BIDS Motion format.",
+  "description": "GaitMoText is a BIDS Motion dataset of markerless optical motion capture recordings from 23 patients undergoing total knee arthroplasty. It includes 345 six-minute walking test trials recorded pre-operatively and 6 weeks post-operatively. Each trial provides 3D anatomical keypoint trajectories (30 landmarks) and 3D joint angles (15 joints) sampled at 80 Hz, supporting clinical gait analysis research.",
+  "methods_description": "Walking trials were recorded with an 8-camera markerless SIMI Motion optical capture system at 80 Hz during a standardized six-minute walking test along a 6-meter corridor. Patients were recorded pre-operatively and 6 weeks post-operatively. Keypoint trajectories and joint angles were converted to BIDS Motion format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,7 +35,7 @@
       "term": "six-minute walking test"
     },
     {
-      "term": "markerless tracking"
+      "term": "joint angles"
     },
     {
       "term": "BIDS Motion"
@@ -76,5 +76,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "eaa8d6f412f69de16ec6847400727d66876a56a3ced50128c99fe09bf3e60a01"
+  "source_hash": "c5ae6587f7e4e5f097882179f71ff1ae2f3a15365b0dc36b1107d00c0b2b824e"
 }
