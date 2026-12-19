@@ -1,3 +1,6 @@
+1.0.4 2026-12-19
+  - Clarified in README.md that this release is the motion-only subset (no separate textual gait-analysis files).
+
 1.0.3 2026-12-15
   - Update metadata date.
 

@@ -20,3 +20,6 @@ Our study was approved by the Ethical Committee of the German Research Center fo
 
 ## Conversion Notes
 - Paired `KeypointCenter.csv` (30 landmarks, 3D positions in m) and `JointAngles.csv` (15 joints, 3D angles in deg) into BIDS Motion `_motion.tsv` + `_channels.tsv` + `_motion.json` at 80 Hz.
+
+## Subset Scope
+This BIDS release is the **motion-only subset** containing the optical motion capture recordings ( data and sidecars). Separate textual gait-analysis files from the upstream record are not included in this release.
