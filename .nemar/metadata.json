@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "GaitMoText: A Multimodal Dataset for Clinical Gait Analysis compromising Optical Motion Capture and Textual Gait Analyses from Patients undergoing Total Knee Arthroplasty",
-  "description": "GaitMoText is a BIDS Motion dataset of markerless optical motion capture recordings from 23 patients undergoing total knee arthroplasty. It contains 345 six-minute-walking-test trials recorded pre-operatively and 6 weeks post-operatively, each with 3D anatomical keypoint trajectories and 3D joint angles. This release is the motion-only subset and includes de-identified demographics for supporting clinical gait analysis research.",
-  "methods_description": "Walking trials were captured with an 8-camera markerless SIMI Motion optical system at 80 Hz during a standardized six-minute walking test along a 6-meter corridor. Each trial yields 30 3D landmark trajectories (m) and 15 3D joint angles (deg), converted to BIDS Motion format. Sessions were pre-operative and 6 weeks post-operative.",
+  "description": "This dataset provides markerless optical motion capture recordings of walking from 23 patients undergoing total knee arthroplasty, recorded before surgery and 6 weeks after surgery. It includes 345 walking trials from a standardized six-minute walking test, captured at 80 Hz with an 8-camera system. Each trial contains 3D positions of 30 anatomical landmarks and 3D angles of 15 joints. De-identified demographics are provided in BIDS Motion format.",
+  "methods_description": "Walking trials were recorded with an 8-camera markerless SIMI Motion optical capture system at 80 Hz during a six-minute walking test along a 6-meter corridor. Patients were recorded pre-operatively and 6 weeks post-operatively. Landmark positions (30 landmarks, m) and joint angles (15 joints, deg) were converted into BIDS Motion format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,7 +21,10 @@
       "term": "gait analysis"
     },
     {
-      "term": "total knee arthroplasty"
+      "term": "Arthroplasty, Replacement, Knee",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019645"
     },
     {
       "term": "Gait",
@@ -29,15 +32,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
     },
     {
-      "term": "Arthroplasty, Replacement, Knee",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019645"
-    },
-    {
-      "term": "markerless tracking"
-    },
-    {
       "term": "six-minute walk test"
+    },
+    {
+      "term": "BIDS Motion"
     }
   ],
   "related_identifiers": [
@@ -81,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "48eea68e79dc51203ad2bf4c01b6ccf044d307183bd0e787a9bdb2a204cb7f0f"
+  "source_hash": "c8c57edddfd062e03d4b0724251cff8da270f96ddf45d597cf4be84e1c174f73"
 }
