@@ -19,8 +19,9 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.20843111",
-      "URL": "https://zenodo.org/records/19728113"
+      "DOI": "doi:10.5281/zenodo.19728113",
+      "URL": "https://zenodo.org/records/19728113",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite Keilhauer, Wang, D\u00fcbel, Stricker & Lorenz (2026), Scientific Data (doi:10.1038/s41597-026-07791-2) and Zenodo dataset doi:10.5281/zenodo.20843111."

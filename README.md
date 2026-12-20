@@ -6,7 +6,7 @@ Associated publication: Keilhauer et al. (2026), Scientific Data, DOI: 10.1038/s
 This BIDS Motion dataset contains 80 Hz SIMI Motion markerless 8-camera optical motion capture recordings from 23 patients undergoing total knee arthroplasty (345 walking trials, 0.5078 hours total) across pre-operative (`ses-pre`) and post-operative (`ses-post`) sessions. Each trial includes 3D anatomical keypoint trajectories (30 landmarks, in m) and 3D joint angles (15 joints, in deg).
 
 ## Scope
-All 23 upstream patients (15 recorded in both `ses-pre` and `ses-post`, 8 recorded in `ses-pre` only) and all 345 optical motion capture trials (`KeypointCenter.csv` + `JointAngles.csv`) are included. Parametric SMPL body-mesh archives (`*_SMPL.npz`, 345 files), textual gait evaluations (`GaitAnalysis/*.txt`), and the raw Excel workbook (`MetaData_Werneck.xlsx`, which held session calendar dates) were omitted; de-identified patient demographics (sex, age, height, affected side, and session availability) were retained in `participants.tsv`.
+All 23 upstream patients (15 recorded in both `ses-pre` and `ses-post`, 8 recorded in `ses-pre` only) and all 345 optical motion capture trials (`KeypointCenter.csv` + `JointAngles.csv`) are included. Parametric SMPL body-mesh archives (`*_SMPL.npz`, 345 files), textual gait evaluations (`GaitAnalysis/*.txt`), and the raw Excel workbook (which held session calendar dates) were omitted; de-identified patient demographics (sex, age, height, affected side, and session availability) were retained in `participants.tsv`.
 
 ## Label Key
 - `ses-pre`: pre-operative session (`PraeOperativ` upstream).
