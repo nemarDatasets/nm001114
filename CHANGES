@@ -1,14 +1,19 @@
-1.0.4 2026-12-19
+1.0.5	2026-12-20
+  - Point SourceDatasets DOI and URL to the versioned Zenodo record 10.5281/zenodo.20843111 (version 1) instead of the concept DOI 10.5281/zenodo.19728113.
+  - Add LICENSE file (CC-BY-4.0, matching dataset_description.json).
+  - README: exact counts (23 participants, 15 ses-post, 345 recordings, 135 channels, 80 Hz), explicit no-events-table statement, directory layout, and generic description of the omitted spreadsheet.
+
+1.0.4	2026-12-19
   - Clarified in README.md that this release is the motion-only subset (no separate textual gait-analysis files).
 
-1.0.3 2026-12-15
+1.0.3	2026-12-15
   - Update metadata date.
 
-1.0.2 2026-12-06
+1.0.2	2026-12-06
   - Add explicit dataset scope, label provenance key, and CC-BY-4.0 summary to README.
 
-1.0.1 2026-12-06
+1.0.1	2026-12-06
   - Align CHANGES release date to 2026-12-06 for release gate verification.
 
-1.0.0 2026-12-04
+1.0.0	2026-12-04
   - Initial BIDS Motion conversion from Zenodo record 19728113 / 20843111 (CC-BY-4.0).

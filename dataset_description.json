@@ -1,6 +1,6 @@
 {
   "Name": "GaitMoText: A Multimodal Dataset for Clinical Gait Analysis compromising Optical Motion Capture and Textual Gait Analyses from Patients undergoing Total Knee Arthroplasty",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -19,8 +19,8 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.19728113",
-      "URL": "https://zenodo.org/records/19728113",
+      "DOI": "doi:10.5281/zenodo.20843111",
+      "URL": "https://zenodo.org/records/20843111",
       "Version": "1"
     }
   ],
