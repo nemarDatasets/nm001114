@@ -1,3 +1,6 @@
+1.0.6	2026-12-21
+  - Normalized SourceDatasets[0].DOI to bare 10.5281/zenodo.20843111 (synced in .nemar/metadata.json), documented omitted visualization script in README.md Scope, and bumped Version to 1.0.6.
+
 1.0.5	2026-12-20
   - Point SourceDatasets DOI and URL to the versioned Zenodo record 10.5281/zenodo.20843111 (version 1) instead of the concept DOI 10.5281/zenodo.19728113.
   - Add LICENSE file (CC-BY-4.0, matching dataset_description.json).
