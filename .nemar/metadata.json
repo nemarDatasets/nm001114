@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "GaitMoText: A Multimodal Dataset for Clinical Gait Analysis compromising Optical Motion Capture and Textual Gait Analyses from Patients undergoing Total Knee Arthroplasty",
-  "description": "This dataset provides markerless optical motion capture recordings of walking from 23 patients undergoing total knee arthroplasty, recorded before surgery and 6 weeks after surgery. It includes 345 walking trials from a standardized six-minute walking test, captured at 80 Hz with an 8-camera system. Each trial contains 3D positions of 30 anatomical landmarks and 3D angles of 15 joints. De-identified demographics are provided in BIDS Motion format.",
-  "methods_description": "Walking trials were recorded with an 8-camera markerless SIMI Motion optical capture system at 80 Hz during a six-minute walking test along a 6-meter corridor. Patients were recorded pre-operatively and 6 weeks post-operatively. Landmark positions (30 landmarks, m) and joint angles (15 joints, deg) were converted into BIDS Motion format.",
+  "description": "GaitMoText is a BIDS Motion dataset of markerless optical motion capture recordings from 23 patients undergoing total knee arthroplasty. It contains 345 six-minute-walking-test trials recorded at 80 Hz with an 8-camera SIMI Motion system, covering pre-operative and 6-week post-operative sessions. Each recording provides 3D positions of 30 anatomical landmarks and 3D angles of 15 joints, together with de-identified patient demographics, to support clinical gait analysis.",
+  "methods_description": "Walking trials were recorded with an 8-camera markerless SIMI Motion optical capture system at 80 Hz during a standardized six-minute walking test along a 6-meter corridor. Recordings were made pre-operatively and 6 weeks post-operatively. Each recording has 135 channels: 90 landmark position channels (m) and 45 joint-angle channels (deg).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,12 +27,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019645"
     },
     {
-      "term": "Gait",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+      "term": "six-minute walk test"
     },
     {
-      "term": "six-minute walk test"
+      "term": "joint kinematics"
     },
     {
       "term": "BIDS Motion"
@@ -58,11 +56,6 @@
       "identifier": "https://nemar.org/dataset/nm001114",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.5281/zenodo.20843111",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -79,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c8c57edddfd062e03d4b0724251cff8da270f96ddf45d597cf4be84e1c174f73"
+  "source_hash": "e179a82507a8f6a453ef0a20f9a0074bb86341893da479b9659aab8c5b5636cb"
 }
