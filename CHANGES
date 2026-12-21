@@ -1,3 +1,6 @@
+1.0.7	2026-12-21
+  - Stated explicit total session count (38 sessions: 23 ses-pre + 15 ses-post) in README.md and bumped Version to 1.0.7.
+
 1.0.6	2026-12-21
   - Normalized SourceDatasets[0].DOI to bare 10.5281/zenodo.20843111 (synced in .nemar/metadata.json), documented omitted visualization script in README.md Scope, and bumped Version to 1.0.6.
 
