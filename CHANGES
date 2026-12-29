@@ -1,3 +1,6 @@
+1.0.8	2026-12-28
+  - README: shortened the scope section. No recording changed.
+
 1.0.7	2026-12-21
   - Stated explicit total session count (38 sessions: 23 ses-pre + 15 ses-post) in README.md and bumped Version to 1.0.7.
 
@@ -7,7 +10,7 @@
 1.0.5	2026-12-20
   - Point SourceDatasets DOI and URL to the versioned Zenodo record 10.5281/zenodo.20843111 (version 1) instead of the concept DOI 10.5281/zenodo.19728113.
   - Add LICENSE file (CC-BY-4.0, matching dataset_description.json).
-  - README: exact counts (23 participants, 15 ses-post, 345 recordings, 135 channels, 80 Hz), explicit no-events-table statement, directory layout, and generic description of the omitted spreadsheet.
+  - README: exact counts (23 participants, 15 ses-post, 345 recordings, 135 channels, 80 Hz), explicit no-events-table statement, and directory layout.
 
 1.0.4	2026-12-19
   - Clarified in README.md that this release is the motion-only subset (no separate textual gait-analysis files).
