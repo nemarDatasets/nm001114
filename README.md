@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001114-blue)](https://doi.org/10.82901/nemar.nm001114)
+
 # GaitMoText: A Multimodal Dataset for Clinical Gait Analysis compromising Optical Motion Capture and Textual Gait Analyses from Patients undergoing Total Knee Arthroplasty
 
 Source record: https://zenodo.org/records/20843111 (version DOI 10.5281/zenodo.20843111, version 1 of concept DOI 10.5281/zenodo.19728113). Licence: CC-BY-4.0 (see `LICENSE`).
